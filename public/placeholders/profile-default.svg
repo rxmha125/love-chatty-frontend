@@ -1,0 +1,14 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="avatarClip">
+      <circle cx="512" cy="512" r="500" />
+    </clipPath>
+  </defs>
+
+  <circle cx="512" cy="512" r="500" fill="#F4F4F7" />
+
+  <g clip-path="url(#avatarClip)">
+    <circle cx="512" cy="395" r="210" fill="#BFC1CB" />
+    <ellipse cx="512" cy="1030" rx="430" ry="330" fill="#BFC1CB" />
+  </g>
+</svg>

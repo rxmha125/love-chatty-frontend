@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-02-26T04:46:54.670Z",
+  "duration_ms": 42785,
+  "base_url": "http://127.0.0.1:4173",
+  "artifact_dir": "frontend/qa-artifacts/mobile",
+  "summary": {
+    "passed": 16,
+    "failed": 0
+  },
+  "results": [
+    {
+      "name": "##5 chat UI viewport 360x640",
+      "status": "passed",
+      "ms": 1639,
+      "details": {
+        "screenshot": "C:\\Users\\Rx MHA\\Documents\\Projects\\LoveChatty-main\\frontend\\qa-artifacts\\mobile\\chat-360x640.png"
+      }
+    },
+    {
+      "name": "##5 chat UI viewport 375x812",
+      "status": "passed",
+      "ms": 1555,
+      "details": {
+        "screenshot": "C:\\Users\\Rx MHA\\Documents\\Projects\\LoveChatty-main\\frontend\\qa-artifacts\\mobile\\chat-375x812.png"
+      }
+    },
+    {
+      "name": "##5 chat UI viewport 390x844",
+      "status": "passed",
+      "ms": 1562,
+      "details": {
+        "screenshot": "C:\\Users\\Rx MHA\\Documents\\Projects\\LoveChatty-main\\frontend\\qa-artifacts\\mobile\\chat-390x844.png"
+      }
+    },
+    {
+      "name": "##5 chat UI viewport 414x896",
+      "status": "passed",
+      "ms": 1553,
+      "details": {
+        "screenshot": "C:\\Users\\Rx MHA\\Documents\\Projects\\LoveChatty-main\\frontend\\qa-artifacts\\mobile\\chat-414x896.png"
+      }
+    },
+    {
+      "name": "##5 keyboard composer focus on Android (Pixel 7 emulation)",
+      "status": "passed",
+      "ms": 1845
+    },
+    {
+      "name": "##5 keyboard composer focus on iPhone (WebKit emulation)",
+      "status": "passed",
+      "ms": 2192
+    },
+    {
+      "name": "##5 long AI responses (code blocks + web cards + long paragraphs) on mobile",
+      "status": "passed",
+      "ms": 1611,
+      "details": {
+        "screenshot": "C:\\Users\\Rx MHA\\Documents\\Projects\\LoveChatty-main\\frontend\\qa-artifacts\\mobile\\ai-long-mobile.png"
+      }
+    },
+    {
+      "name": "##5 dialogs/dropdowns/OTP/profile forms on mobile",
+      "status": "passed",
+      "ms": 4634
+    },
+    {
+      "name": "##5 mobile dialogs/dropdowns additional checks (search/media panels)",
+      "status": "passed",
+      "ms": 2567
+    },
+    {
+      "name": "##5 group create dialog on mobile",
+      "status": "passed",
+      "ms": 3345
+    },
+    {
+      "name": "##5 image viewer and call overlays on mobile",
+      "status": "passed",
+      "ms": 2790
+    },
+    {
+      "name": "##5 touch target sizes and spacing (buttons, menus, inputs)",
+      "status": "passed",
+      "ms": 2748,
+      "details": {
+        "measured": [
+          {
+            "name": "openContacts",
+            "width": 44,
+            "height": 44
+          },
+          {
+            "name": "voiceCall",
+            "width": 44,
+            "height": 44
+          },
+          {
+            "name": "moreActions",
+            "width": 44,
+            "height": 44
+          },
+          {
+            "name": "composerSend",
+            "width": 44,
+            "height": 44
+          },
+          {
+            "name": "composerInput",
+            "width": 154,
+            "height": 24
+          }
+        ],
+        "menuHeights": [
+          42,
+          43,
+          43,
+          43,
+          43
+        ]
+      }
+    },
+    {
+      "name": "##5 safe-area padding (notch devices) behavior",
+      "status": "passed",
+      "ms": 3488,
+      "details": {
+        "beforePadding": "0px",
+        "afterPadding": "24px",
+        "overlayTop1": 32,
+        "overlayTop2": 48
+      }
+    },
+    {
+      "name": "##5 animation smoothness low-end simulation",
+      "status": "passed",
+      "ms": 4022,
+      "details": {
+        "rafCount": 62,
+        "openSheetMs": 399
+      }
+    },
+    {
+      "name": "##5 reduced motion support",
+      "status": "passed",
+      "ms": 2618,
+      "details": {
+        "animationInfo": {
+          "animationDuration": "1e-05s",
+          "transitionDuration": "1e-05s",
+          "scrollBehavior": "auto"
+        },
+        "thumbStripBehavior": "auto"
+      }
+    },
+    {
+      "name": "##5 color contrast/readability across app panels",
+      "status": "passed",
+      "ms": 4423
+    }
+  ]
+}
